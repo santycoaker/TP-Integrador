@@ -1,4 +1,4 @@
-# Trabajo Práctico - Programación II
+# Trabajo Integrador - Programación II
 Integrantes: 
 
 Informe del Alcance del Programa
