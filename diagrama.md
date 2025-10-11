@@ -1,6 +1,6 @@
 # Diagrama de Clases
 
-A continuación se detalla el diagrama de clases del sistema de gestión de clubes deportivos, jugadores y goles.
+A continuación se detalla el diagrama de clases del sistema de gestión de clubes, jugadores y goles.
 
 ```text
 
