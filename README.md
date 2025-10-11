@@ -1,3 +1,6 @@
+# Trabajo Práctico - Programación II
+Integrantes: 
+
 Informe del Alcance del Programa
 1. Título del Proyecto
 Sistema de Gestión Deportiva 
