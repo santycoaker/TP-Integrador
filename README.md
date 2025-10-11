@@ -61,4 +61,4 @@ Módulo de operaciones: Funciones
 
 Cada módulo se define en archivos separados (.h y .cpp) para mantener una estructura ordenada y escalable.
 
-
+[Ver diagrama de clases](./diagrama.md)
